@@ -16,5 +16,5 @@ def load_documents():
         docs.append({
             "id": doc.doc_id,
             "text": text
-        })تع
+        })
     return docs
